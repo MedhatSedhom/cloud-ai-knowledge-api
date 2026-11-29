@@ -1,0 +1,14 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      SEED_DEMO_DATA: "true"
+      TOP_K: "3"
+    volumes:
+      - knowledge-data:/data
+    restart: unless-stopped
+
+volumes:
+  knowledge-data:

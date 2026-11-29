@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Remote work policy",
+    "content": "Employees may work remotely up to three days per week. Remote days must be agreed with the team lead in the shared calendar. A company laptop and VPN access are required for remote work.",
+    "tags": ["hr", "policy"]
+  },
+  {
+    "title": "Expense reimbursement",
+    "content": "Travel expenses are reimbursed within 14 days after submitting receipts in the expense tool. Hotel costs are covered up to 150 euros per night. Taxi rides need a short business justification.",
+    "tags": ["finance"]
+  },
+  {
+    "title": "On-call runbook",
+    "content": "The on-call engineer acknowledges alerts within 15 minutes. If the API health check fails, restart the container and check the CloudWatch logs. Escalate to the platform team if the outage lasts longer than 30 minutes.",
+    "tags": ["ops", "runbook"]
+  },
+  {
+    "title": "Deployment process",
+    "content": "Every merge to main triggers the CI pipeline, which runs linting, unit tests and a Docker build. Infrastructure changes are applied with Terraform after a reviewed plan. Production deployments happen on weekdays before 16:00.",
+    "tags": ["devops"]
+  },
+  {
+    "title": "Data protection basics",
+    "content": "Personal data must not be written to application logs. Customer files are stored in encrypted S3 buckets with public access blocked. Access to production data requires an approved IAM role.",
+    "tags": ["security", "gdpr"]
+  },
+  {
+    "title": "Onboarding checklist",
+    "content": "New team members receive their accounts on the first day. During the first week they set up the local development environment with Docker and complete the security training. A buddy is assigned for the first month.",
+    "tags": ["hr", "onboarding"]
+  }
+]
